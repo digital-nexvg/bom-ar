@@ -133,6 +133,11 @@ function checkReveal() {
 window.addEventListener('scroll', checkReveal);
 checkReveal();
 
+var currentYear = document.getElementById('currentYear');
+if (currentYear) {
+  currentYear.textContent = new Date().getFullYear();
+}
+
 // WhatsApp: sobe quando chega no footer
 var waFloat = document.querySelector('.whatsapp-float');
 var footer = document.querySelector('footer');
